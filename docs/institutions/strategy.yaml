@@ -4,11 +4,11 @@ project:
   status: public_case_study
   date: 2026-07
   public_url: "https://aimez.ai/institutions/"
-  source_report: "Vanderbilt University: Institutional Strategy for Interdisciplinary AI, Design, and Cultural Production"
+  source_report: "Vanderbilt University: Institutional Strategy for Interdisciplinary AI, Design and Cultural Production"
 
 research_question: >-
-  Which institutional operating systems could Vanderbilt build during the
-  next three years by connecting assets that already exist?
+  Which institutional operating systems does the July 2026 study name for the
+  next three years from assets that already exist?
 
 central_observation: >-
   Vanderbilt has assembled substantial AI, computing, clinical, music,
@@ -47,7 +47,7 @@ editorial_constraints:
 ranking:
   criteria:
     - institutional_fit
-    - speed_to_pilot
+    - speed_to_start
     - research_value
     - student_value
     - public_visibility
@@ -67,7 +67,7 @@ ranking:
       launch: summer_2027
     - rank: 3
       id: bicoastal_fellowship
-      title: "Nashville–San Francisco Bi-Coastal AI-Design Fellowship"
+      title: "Nashville-San Francisco Bi-Coastal AI-Design Fellowship"
       initial_cost: 200000
       launch: fall_2026_virtual
     - rank: 4
@@ -130,7 +130,7 @@ initiatives:
     gap: >-
       Existing music-and-AI activity produces contact without a recurring rule
       that requires joint proposals and inspectable co-produced artifacts.
-    pilot:
+    first_year:
       duration_months: 12
       teams: 3
       grant_per_team: 25000
@@ -155,7 +155,7 @@ initiatives:
     gap: >-
       AI labs have no tested Vanderbilt residency pathway that brings artistic
       inquiry into research before public presentation.
-    pilot:
+    first_year:
       residents: 3
       duration_weeks: 10
       stipend_per_resident: 10000
@@ -176,7 +176,7 @@ initiatives:
       Nashville and San Francisco can remain administratively connected while
       lacking a project mechanism that makes researchers and designers jointly
       responsible for one output.
-    pilot:
+    first_year:
       phase_1:
         year: 2026_2027
         format: virtual
@@ -200,7 +200,7 @@ initiatives:
     gap: >-
       Cultural partnerships remain event-based or collection-specific and lack
       a recurring co-commissioning process with AI research teams.
-    pilot:
+    first_year:
       commissions:
         - partner: frist
           output: interactive_ai_exhibit
@@ -218,7 +218,7 @@ initiatives:
     gap: >-
       Clinical AI, HCI, law, education and humanities governance work lacks a
       common appointment structure, funding program and operational policy path.
-    pilot:
+    first_year:
       start: fall_2026
       actions:
         - publish_joint_research_agenda
@@ -237,7 +237,7 @@ initiatives:
     gap: >-
       Teams must negotiate access across spaces governed for separate primary
       users because no neutral production environment belongs to the collaboration.
-    pilot:
+    first_year:
       temporary_space:
         year: 2027
         candidate_hosts: [wondry, engineering]

@@ -321,7 +321,7 @@ a:focus-visible {
 
 .project-grid {
   border-bottom: 1px solid var(--line);
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .project-cell {
@@ -491,6 +491,10 @@ a:focus-visible {
 .site-footer a:hover,
 .site-footer a:focus-visible {
   color: var(--ink);
+}
+
+.footer-note {
+  margin: 0;
 }
 
 .footer-links {

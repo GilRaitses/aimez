@@ -321,7 +321,7 @@ a:focus-visible {
 
 .project-grid {
   border-bottom: 1px solid var(--line);
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .project-cell {
@@ -347,11 +347,6 @@ a:focus-visible {
 .card-media {
   aspect-ratio: 16 / 9;
   margin: 0 0 18px;
-  object-fit: cover;
-}
-
-.card-media.is-map {
-  background: #d7eef8;
   object-fit: cover;
 }
 
@@ -491,6 +486,10 @@ a:focus-visible {
 .site-footer a:hover,
 .site-footer a:focus-visible {
   color: var(--ink);
+}
+
+.footer-note {
+  margin: 0;
 }
 
 .footer-links {

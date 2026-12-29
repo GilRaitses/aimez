@@ -303,6 +303,12 @@ a:focus-visible {
   margin: 0 0 16px;
 }
 
+.hero-visual .figure-label {
+  color: var(--ink-body);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
 .route-frame,
 .card-media,
 .split-media img,
@@ -394,6 +400,38 @@ a:focus-visible {
   font-size: 11px;
   line-height: 1;
   padding: 4px 10px;
+}
+
+.project-cell-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 24px;
+}
+
+.project-card-text .project-title {
+  font-size: clamp(80px, 10vw, 144px);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  margin: 0 0 28px;
+}
+
+.project-card-text .project-copy {
+  font-size: 22px;
+  line-height: 1.45;
+  max-width: 34ch;
+}
+
+.project-card-text .chip-row {
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding-top: 24px;
 }
 
 .contour-band {
@@ -800,6 +838,26 @@ input[type="tel"] {
 }
 
 @media (max-width: 980px) {
+  .project-card-text {
+    padding: 8px 0 0;
+  }
+
+  .project-card-text .project-title {
+    font-size: 64px;
+    letter-spacing: -0.05em;
+    margin-bottom: 16px;
+  }
+
+  .project-card-text .project-copy {
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .project-card-text .chip-row {
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
   .hero-grid,
   .project-grid,
   .split-grid,

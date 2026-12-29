@@ -350,11 +350,6 @@ a:focus-visible {
   object-fit: cover;
 }
 
-.card-media.is-map {
-  background: #d7eef8;
-  object-fit: cover;
-}
-
 .card-media.is-ui {
   background: #f4f4f2;
   object-fit: cover;
